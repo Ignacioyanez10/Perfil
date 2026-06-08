@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Perfil Personal</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <aside>
+    <div class="avatar-wrap">
+      <div class="avatar">
+        <img src="avatar.jpg" alt="Avatar de Ignacio" style="border-radius: 50%;" width="72" height="72" />
+      </div>
+      <div>
+        <div class="avatar-name">Ignacio Yañez</div>
+        <div class="avatar-role">Estudiante · Desarrollador</div>
+      </div>
+    </div>
+
+    <div class="info-list">
+      <div class="info-row">
+        <i class="ti ti-calendar"></i>
+        <div>
+          <div class="info-label">Edad</div>
+          <div class="info-val">20 años</div>
+        </div>
+      </div>
+      <div class="info-row">
+        <i class="ti ti-school"></i>
+        <div>
+          <div class="info-label">Carrera</div>
+          <div class="info-val">Ingeniería de ejecucion en Informática</div>
+        </div>
+      </div>
+      <div class="info-row">
+        <i class="ti ti-map-pin"></i>
+        <div>
+          <div class="info-label">Ciudad</div>
+          <div class="info-val">Chillan, Chile</div>
+        </div>
+      </div>
+      <div class="info-row">
+        <i class="ti ti-mail"></i>
+        <div>
+          <div class="info-label">Correo</div>
+          <div class="info-val small">iyanezp@it.ucsc.cl</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+  </aside>
+
+  <main>
+    <!-- PÁGINA 1: Perfil -->
+    <div id="perfil" class="page visible">
+      <div>
+        <div class="section-title">Sobre mí</div>
+        <p class="bio-text">
+          Hola, soy Ignacio, estudiante de ingeniería de ejecucion en informatica apasionado por la tecnología y el desarrollo de software.
+          Me gusta resolver problemas complejos y aprender cosas nuevas cada día. Disfruto trabajar en proyectos
+          que combinen creatividad con lógica.
+        </p>
+      </div>
+
+      <div>
+        <div class="section-title">Habilidades</div>
+        <div class="skills-grid">
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">HTML / CSS</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">Excel</span>
+          <span class="skill-tag">Redes</span>
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">C#</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-title">Hobbies</div>
+        <div class="hobbies-grid">
+          <div class="hobby-card">
+            <i class="ti ti-device-gamepad-2"></i>
+            <span>Videojuegos</span>
+          </div>
+          <div class="hobby-card">
+            <i class="ti ti-music"></i>
+            <span>Música</span>
+          </div>
+          <div class="hobby-card">
+            <i class="ti ti-book"></i>
+            <span>Lectura</span>
+          </div>
+          <div class="hobby-card">
+            <i class="ti ti-code"></i>
+            <span>Programar</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PÁGINA 2: Contacto -->
+    <div id="contacto" class="page">
+      <div>
+        <div class="section-title">Envíame un mensaje</div>
+        <div class="contact-form">
+          <div>
+            <div class="field-label">Nombre</div>
+            <input type="text" placeholder="Tu nombre" />
+          </div>
+          <div>
+            <div class="field-label">Correo</div>
+            <input type="email" placeholder="tu@correo.com" />
+          </div>
+          <div>
+            <div class="field-label">Mensaje</div>
+            <textarea placeholder="Escribe tu mensaje aquí..."></textarea>
+          </div>
+          <button class="send-btn">Enviar ↗</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+  function showPage(id, btn) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('visible'));
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('visible');
+    btn.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
